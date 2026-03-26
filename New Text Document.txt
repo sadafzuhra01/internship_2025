@@ -1,0 +1,16 @@
+import autogen
+
+config_list[
+    {
+        'model' :'gpt-3.5-turbo-16k',
+        'OPENAI_API_KEY':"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"
+    }
+]
+
+llm_config= {
+    "request_timeout":600,
+    "seed":42,
+    "config_list":config_list,
+    "temprature":0    
+}
+

@@ -24,7 +24,7 @@ Happy Coding!
 Sadaf Zuhra
 Microinformatics Intern - 2025
 
-EMAIL: [sadafzuhra788@gmail.com]
+EMAIL: [sadaf.zuhra01@gmail.com]
 
 For guidance or collaboration, feel free to open an issue or connect via the Email. Let’s grow and learn together!
 
